@@ -1,0 +1,109 @@
+:root {
+            --brand-green: #2ecc71;
+            --brand-dark: #2ecc71;
+            --brand-gold: #f1c40f;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            color: #4b4747;
+        }
+
+        h1, h2, h3, .navbar-brand {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Navbar */
+        .navbar-brand {
+            font-size: 1.8rem;
+            color: var(--brand-green) !important;
+            font-weight: bold;
+        }
+        .nav-link {
+            font-weight: 700;
+            color: var(--brand-dark);
+        }
+        .nav-link:hover {
+            color: var(--brand-green);
+        }
+        .btn-cta {
+            background-color: var(--brand-green);
+            color: white;
+            border-radius: 0;
+            padding: 10px 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: none;
+        }
+        .btn-cta:hover {
+            background-color: #27ae60;
+            color: white;
+        }
+
+        /* Hero Carousel */
+        .carousel-item {
+            height: 80vh;
+        }
+        .carousel-item img {
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.6); /* Darkens image so text pops */
+        }
+        .carousel-caption {
+            bottom: 40%;
+        }
+
+        /* Filter Buttons */
+        .filter-btn {
+            border: 2px solid var(--brand-green);
+            background: transparent;
+            color: var(--brand-green);
+            padding: 8px 20px;
+            margin: 0 5px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--brand-green);
+            color: white;
+        }
+
+        /* Product Card */
+        .product-card {
+            border: none;
+            transition: transform 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+        .badge-organic {
+            background-color: var(--brand-green);
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--brand-dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        footer a {
+            color: #f6f3f3;
+            text-decoration: none;
+        }
+        footer a:hover {
+            color: white;
+        }
